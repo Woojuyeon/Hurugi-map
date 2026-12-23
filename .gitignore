@@ -13,9 +13,3 @@
 .externalNativeBuild
 .cxx
 local.properties
-
-.idea/
-.kotlin/
-*.jks
-*.keystore
-secrets.properties
